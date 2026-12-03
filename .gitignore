@@ -1,0 +1,18 @@
+# Build
+build/
+*.o
+*.gcda
+*.gcno
+*.gcov
+# Java
+target/
+*.class
+# Node / Angular
+node_modules/
+dist/
+.angular/
+# IDE
+.vscode/
+.idea/
+# Env / secrets
+.env
