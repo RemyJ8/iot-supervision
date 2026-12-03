@@ -1,34 +1,36 @@
 # IoT Supervision
 
-Plateforme de supervision de capteurs : firmware C/C++, backend Java Spring Boot, frontend Angular.
-Les pratiques de développement s'inspirent de DO-178C (exigences, traçabilité, MISRA, couverture structurelle) à titre d'exercice. Le projet n'est pas certifié.
+Sensor monitoring platform: C/C++ firmware, Java Spring Boot backend and Angular frontend.
+Development practices are inspired by DO-178C (traced requirements, MISRA, structural coverage) as a learning exercise. The project is not certified.
 
 ## Architecture
 
-Téléphone (Sensor Logger) -> firmware C/C++ -> MQTT (Mosquitto) -> backend Spring Boot -> PostgreSQL -> frontend Angular
+Smartphone (Sensor Logger) -> C/C++ firmware -> MQTT (Mosquitto) -> Spring Boot backend -> PostgreSQL -> Angular frontend
 
-La source de données est isolée derrière l'interface `SensorSource` : téléphone ou simulation aujourd'hui, capteur réel (ESP32) plus tard.
+The data source is isolated behind the `SensorSource` interface: smartphone or simulation today, real sensor (ESP32) later.
 
 ## Structure
 
-| Dossier | Contenu |
+| Folder | Content |
 |---|---|
-| `firmware/` | Code C/C++ et tests unitaires |
-| `backend/` | API Java Spring Boot |
-| `frontend/` | Interface Angular |
-| `docs/` | Exigences, traçabilité, plan de développement |
-| `infra/` | Configuration des services (Mosquitto) |
+| `firmware/` | C/C++ code and unit tests |
+| `backend/` | Java Spring Boot API |
+| `frontend/` | Angular interface |
+| `docs/` | Requirements, traceability, development plan |
+| `infra/` | Service configuration (Mosquitto) |
 
-## Lancer l'infrastructure
+## Run the infrastructure
 
 ```bash
 cp .env.example .env
 docker compose up -d
 ```
 
-## Avancement
+The backend and frontend containers will be added as those components are developed.
 
-- [x] Semaine 1 : dépôt, infrastructure, exigences
-- [ ] Semaine 2 : firmware, tests, analyse statique
-- [ ] Semaine 3 : backend Java
-- [ ] Semaine 4 : frontend, documentation
+## Progress
+
+- [x] Week 1: repository, infrastructure, requirements
+- [ ] Week 2: firmware, tests, static analysis
+- [ ] Week 3: Java backend
+- [ ] Week 4: frontend, documentation
